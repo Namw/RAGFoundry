@@ -1,0 +1,86 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model files (optional, uncomment if needed)
+# *.bin
+# *.safetensors
+# *.gguf
+# Ignore local fine-tuned and base model directories
+App/Fine-tuning/Qwen1.5-0.5B/
+App/Fine-tuning/Qwen1.5-0.5B/**
+App/Fine-tuning/qwen_finetuned_demo/
+App/Fine-tuning/qwen_finetuned_demo/**
+App/localModelRAG/chroma_db/
+App/localModelRAG/chroma_db/**
+# Ignore Chroma DB files across the repo
+**/chroma.sqlite3
+**/data_level0.bin
+**/link_lists.bin
+**/header.bin
+**/length.bin
+
+# Chroma vector database
+chroma_db/
+*.chroma/
+
+# Datasets and large model outputs
+App/Fine-tuning/datasets/
+App/Fine-tuning/*.safetensors
+App/Fine-tuning/**/*.safetensors
+App/Fine-tuning/qwen_finetuned_demo/**
+
+# Local demo DBs
+study_code/chroma_faq/
+study_code/chroma_db/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+temp/
